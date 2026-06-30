@@ -1,0 +1,41 @@
+# Dependency directories
+vendor/
+
+# Binary builds
+danteshop-be
+danteshop-be.exe
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.out
+
+# Dependency directories (residual)
+node_modules/
+dist/
+
+# Local configuration files
+.env
+.env.prod
+.env.uat
+.env.local
+.env.*.local
+
+# IDE settings
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS metadata
+.DS_Store
+Thumbs.db
